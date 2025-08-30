@@ -128,7 +128,7 @@ public class ReviewServiceImpl implements ReviewService {
         }
 
         if(LocalDateTime.now().isAfter(existingReview.getDatePosted().plusHours(48))) {
-            throw new ReviewNotAllowedException("Review can no longer bew edited");
+            throw new ReviewNotAllowedException("Review can no longer be edited");
         }
 
         existingReview.setContent(review.getContent());
